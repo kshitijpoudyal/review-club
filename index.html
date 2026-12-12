@@ -12,7 +12,8 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Review Club" />
-    <link rel="apple-touch-icon" href="/icons/icon-192.svg" />
+    <!-- iOS ignores SVG touch icons; needs an opaque 180x180 PNG (it rounds the corners itself) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <title>Review Club</title>
     <script>
       // Apply the saved or system theme before first paint (see src/hooks/useTheme.ts)
