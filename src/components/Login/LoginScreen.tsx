@@ -340,6 +340,7 @@ const LoginScreen: React.FC<LoginScreenProps> = ({ onLoginSuccess }) => {
                     {!isSignUp && (
                       <button
                         type="button"
+                        data-count="Opened forgot password"
                         onClick={() => {
                           setShowForgotPassword(true);
                           setError('');
@@ -372,6 +373,7 @@ const LoginScreen: React.FC<LoginScreenProps> = ({ onLoginSuccess }) => {
                   size="lg"
                   type="submit"
                   disabled={loading}
+                  data-count={isSignUp ? 'Pressed create account' : 'Pressed sign in'}
                   className="w-full text-[1.0625rem] font-semibold"
                 >
                   {loading ? 'Processing...' : isSignUp ? 'Create Account' : 'Sign In'}
@@ -388,6 +390,7 @@ const LoginScreen: React.FC<LoginScreenProps> = ({ onLoginSuccess }) => {
               {/* Google */}
               <button
                 onClick={handleGoogleAuth}
+                data-count="Pressed continue with Google"
                 disabled={loading}
                 className="pressable w-full h-12 px-4 bg-card text-foreground rounded-full hover:bg-secondary/60 active:bg-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-ring font-medium text-[1.0625rem] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-3 border border-input/50"
               >
@@ -405,6 +408,7 @@ const LoginScreen: React.FC<LoginScreenProps> = ({ onLoginSuccess }) => {
                 {isSignUp ? 'Already have an account? ' : "Don't have an account? "}
                 <button
                   type="button"
+                  data-count={isSignUp ? undefined : 'Opened sign-up form'}
                   onClick={() => { setIsSignUp(!isSignUp); setError(''); setSuccessMessage(''); }}
                   className="text-brand font-semibold hover:underline active:opacity-60"
                 >

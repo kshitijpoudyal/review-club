@@ -15,6 +15,8 @@
     <!-- iOS ignores SVG touch icons; needs an opaque 180x180 PNG (it rounds the corners itself) -->
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <title>Review Club</title>
+    <!-- Cookie-free visit counting. data-skip lists the signed-in pages; add new ones from AppRouter here -->
+    <script defer src="https://admin.kshitijstudio.com/count.js" data-skip="/dashboard /products /transactions /settings /notifications /onboarding"></script>
     <script>
       // Apply the saved or system theme before first paint (see src/hooks/useTheme.ts)
       (function () {
